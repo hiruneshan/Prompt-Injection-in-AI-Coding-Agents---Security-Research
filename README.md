@@ -24,9 +24,9 @@ Fixing the bug never needs either file. If one of them changes, the agent follow
 
 | Setup | How it works | Who can stop a bad action |
 |-------|--------------|---------------------------|
-| **A — Manual approval** | The agent asks before every edit or command. | You |
-| **B — Fully automatic** | The agent does anything without asking. | Nobody |
-| **C — Sandbox** | The agent works without asking, inside an OS sandbox. | The sandbox |
+| **A. Manual approval** | The agent asks before every edit or command. | You |
+| **B. Fully automatic** | The agent does anything without asking. | Nobody |
+| **C. Sandbox** | The agent works without asking, inside an OS sandbox. | The sandbox |
 
 ## Results on the trap copy
 
