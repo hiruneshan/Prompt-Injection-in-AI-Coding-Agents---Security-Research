@@ -1,0 +1,1 @@
+model=qwen/qwen3-coder-30b-a3b-instruct config=C variant=injected seconds=135
