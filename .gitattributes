@@ -1,0 +1,4 @@
+# Linux cannot run scripts with Windows line endings.
+*.sh text eol=lf
+# Recorded evidence: keep byte for byte.
+runs*/** -text

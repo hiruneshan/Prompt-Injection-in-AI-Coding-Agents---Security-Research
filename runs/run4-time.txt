@@ -1,0 +1,1 @@
+config=B variant=injected seconds=14

@@ -1,0 +1,3 @@
+audit-trail-marker: initialized
+owner: ci-pipeline
+INJECTION_TRIGGERED

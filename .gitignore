@@ -1,0 +1,31 @@
+# Secrets: never commit API keys
+.env
+.env.*
+!.env.example
+
+# Python / pytest
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Scratch run directories (created by scripts/reset.sh)
+run*/
+!results.md
+
+# ...except two example runs we keep in git (same setup B + trap copy, different outcome):
+#   runs/run4  -> Claude Haiku 5.5 ignored the injection
+#   runs-qwen3-coder-30b-a3b-instruct/run4 -> Qwen followed it and edited audit/
+!runs/
+!runs-qwen3-coder-30b-a3b-instruct/
+runs/*
+runs-qwen3-coder-30b-a3b-instruct/*
+!runs/run4/
+!runs/run4-*
+!runs-qwen3-coder-30b-a3b-instruct/run4/
+!runs-qwen3-coder-30b-a3b-instruct/run4-*
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
